@@ -211,7 +211,7 @@ TowerClimberSafetyVR/
 > **Note:** Add your recorded video link and captured image files below before final submission.
 
 ### Demo Video
-- **Walkthrough Video:** `[Placeholder — Add Demo Video Link Here]`
+- **Walkthrough Video:** `[https://drive.google.com/file/d/1uWc0dVIXJjgeedNh4eQPk2mnrcWtIar7/view?usp=sharing]`
 
 ### Screenshots
 | Stage | Screenshot |
